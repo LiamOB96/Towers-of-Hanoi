@@ -1,4 +1,5 @@
 from stack import Stack
+from visualise import draw
 
 print("\nLet's play Towers of Hanoi!!")
 
@@ -58,6 +59,7 @@ while stacks[2].get_size() != num_disks:
             disk = from_stack.pop()
             to_stack.push(disk)
             num_user_moves += 1
+            draw(stacks)
             break
         else:
             print("\n\nInvalid Move. Try Again")
